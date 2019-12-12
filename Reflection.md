@@ -1,1 +1,3 @@
-tree
+At the beginning of the work we didn't understand how difficult its execution could be. 
+The realization of the code in arduino was very complicated, the use of a Wireless that stored information complicated the work a lot, however the team managed to finish it and finally it worked. An arduino send information to the other and vice versa being able to store the sent codes.
+On the other hand, making the prototype was a puzzle because the soldier assembly took up a lot of space and the product had to be a pendant, so we had to compress it to the fullest without damaging any internal system element.
